@@ -28,7 +28,7 @@
 # uv and versioned by it. Raising the ceiling takes that measurement at
 # the new minor. That a pure-Python project of
 # this organization uses this backend at all is btclib-org/.github#118
-requires = ["uv_build>=0.12.0,<0.14"]
+requires = ["uv_build>=0.12.0,<0.15"]
 build-backend = "uv_build"
 
 [project]
@@ -219,7 +219,7 @@ check = [
     # .pre-commit-config.yaml's own pyroma hook is what section 12 of the
     # organization's standard asks for: a hook building the project uses a
     # backend [build-system] admits
-    "uv_build>=0.12.0,<0.14",
+    "uv_build>=0.12.0,<0.15",
 ]
 docs = [
     # furo brings in soupsieve, through beautifulsoup4, and soupsieve's
